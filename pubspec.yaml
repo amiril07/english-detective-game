@@ -1,0 +1,47 @@
+name: my_detective_game
+description: "Tag Quest - The Detective's Interrogation (Flutter + Flame)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.4.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.18.0
+  video_player: ^2.14.1
+  flame_audio: ^2.12.2
+  audioplayers: ^6.8.1
+  shared_preferences: ^2.3.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/background/
+    - assets/images/characters/
+    - assets/images/ui/
+    - assets/images/main menu ui/
+    - assets/images/level ui/
+    - assets/video/
+    - assets/audio/sfx/
+    - assets/audio/bgm/
+    - assets/audio/backsound/
+  fonts:
+    - family: SpecialElite
+      fonts:
+        - asset: assets/fonts/SpecialElite-Regular.ttf
+    - family: CourierPrime
+      fonts:
+        - asset: assets/fonts/CourierPrime-Regular.ttf
+        - asset: assets/fonts/CourierPrime-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/CourierPrime-Italic.ttf
+          style: italic
+        - asset: assets/fonts/CourierPrime-BoldItalic.ttf
+          weight: 700
+          style: italic
